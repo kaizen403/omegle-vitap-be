@@ -1,0 +1,14 @@
+{
+  "name": "omeagle-vitap-backend",
+  "version": "1.0.0",
+  "description": "Production-ready Go backend for Agora token generation",
+  "scripts": {
+    "start": "./start.sh",
+    "dev": "go run main.go",
+    "build": "go build -o server",
+    "test": "go test ./...",
+    "clean": "rm -f server"
+  },
+  "author": "",
+  "license": "MIT"
+}
